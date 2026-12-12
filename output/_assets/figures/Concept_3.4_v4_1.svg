@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 3.4, figure 1</title>
+	<desc>Follow a positive charge to the right: potential and electric potential energy decrease. In a uniform region the potential graph has constant slope, while the field is constant. A negative charge has the opposite potential-energy change.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="193" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,386) scale(1,-1)">UNIFORM PLATES: FIELD AND POTENTIAL ARE RELATED, NOT IDENTICAL</text>
+			<path d="M 45,63 L 45,165 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="28" y="177" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,354) scale(1,-1)">+ plate</text>
+			<path d="M 190,63 L 190,165 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="173" y="177" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,354) scale(1,-1)">- plate</text>
+			<path d="M 58,85 L 178,85 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,85 L 171.69687,88.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,85 L 171.69687,81.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 58,115 L 178,115 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,115 L 171.69687,118.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,115 L 171.69687,111.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 58,145 L 178,145 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,145 L 171.69687,148.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 178,145 L 171.69687,141.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="61" y="42" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,84) scale(1,-1)">E points from + to -</text>
+			<path d="M 282,65 L 462,65 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 462,65 L 455.69687,68.044759 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 462,65 L 455.69687,61.955241 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 282,65 L 282,165 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 282,165 L 278.955241,158.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 282,165 L 285.044759,158.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="402" y="47" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,94) scale(1,-1)">distance x</text>
+			<text x="267" y="170" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,340) scale(1,-1)">potential V</text>
+			<polyline points="288 150, 447 75" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<text x="17" y="12" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,24) scale(1,-1)">Uniform plates: |E|=|Delta V|/d. For a positive charge, Delta U=q Delta V.</text>
+		</g>
+	</g>
+</svg>

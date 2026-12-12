@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="200" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 200" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 1.6, figure 1</title>
+	<desc>Compare total bar heights, then the coloured parts. During a loss-free fall, the decrease in gravitational potential energy becomes kinetic energy. If drag matters, add an internal-energy/transfer account instead of silently losing energy.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="200"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-200)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="183" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,366) scale(1,-1)">ENERGY CAN CHANGE STORE WITHOUT DISAPPEARING</text>
+			<text x="27" y="157" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,314) scale(1,-1)">Top: at rest</text>
+			<rect x="42" y="35" width="46" height="105" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="43" y="36" width="44" height="100" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,66%); fill-rule: evenodd;"/>
+			<text x="193" y="157" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,314) scale(1,-1)">Half the height</text>
+			<rect x="208" y="35" width="46" height="105" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="209" y="36" width="44" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,66%); fill-rule: evenodd;"/>
+			<rect x="209" y="86" width="44" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<text x="359" y="157" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,314) scale(1,-1)">Bottom: moving</text>
+			<rect x="374" y="35" width="46" height="105" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="375" y="36" width="44" height="100" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<text x="20" y="10" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">Blue: gravitational potential. Green: kinetic. Equal totals assume negligible drag/friction.</text>
+		</g>
+	</g>
+</svg>

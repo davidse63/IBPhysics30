@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="206" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 206" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 5.5, figure 1</title>
+	<desc>Two paths feed the same point P. An extra whole wavelength preserves phase; an odd half-wavelength reverses it. Determine the path difference before choosing a bright/dark condition. The schematic rays do not encode a measured wavelength.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="206"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-206)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="189" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,378) scale(1,-1)">TWO-SLIT INTERFERENCE: PATH DIFFERENCE CONTROLS PHASE</text>
+			<path d="M 99,45 L 99,167 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<rect x="94" y="79" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="99" cy="84" r="3" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<rect x="94" y="127" width="10" height="10" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="99" cy="132" r="3" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="385" cy="143" r="4" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<path d="M 102,132 L 385,143 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 102,84 L 385,143 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="30" y="131" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,262) scale(1,-1)">slit 1</text>
+			<text x="30" y="82" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,164) scale(1,-1)">slit 2</text>
+			<text x="394" y="145" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,290) scale(1,-1)">P</text>
+			<text x="161" y="169" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,338) scale(1,-1)">Compare the two lengths, not just their angles.</text>
+			<text x="151" y="59" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,118) scale(1,-1)">Delta path = m lambda: bright</text>
+			<text x="151" y="38" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,76) scale(1,-1)">Delta path = (m+1/2)lambda: dark</text>
+			<text x="10" y="10" style="font-family: Arial, sans-serif; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">These bright/dark conditions assume initially in-phase coherent sources; complete darkness also needs equal amplitudes.</text>
+		</g>
+	</g>
+</svg>

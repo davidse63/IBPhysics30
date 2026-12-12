@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="244" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 244" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 9.1, figure 2</title>
+	<desc>Locate each path instead of assigning the whole cup one label. The spoon conducts, moving air convects, and surfaces exchange radiation. Vapour leaving the liquid adds evaporative cooling. Do not add the wall-conduction rate to its downstream convection rate as if they were separate steady losses.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="244"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-244)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="227" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,454) scale(1,-1)">ONE HOT CUP CAN COOL BY SEVERAL PROCESSES AT ONCE</text>
+			<rect x="193" y="69" width="109" height="97" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(87%,93%,94%); fill-rule: evenodd;"/>
+			<rect x="198" y="74" width="99" height="65" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,77%,68%); fill-rule: evenodd;"/>
+			<path d="M 302,94 L 325,94 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 325,94 L 325,145 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 325,145 L 302,145 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 3;"/>
+			<path d="M 231,126 L 275,198 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 5;"/>
+			<path d="M 244,146 L 267,184 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 267,184 L 261.131431,180.184256 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 267,184 L 266.341014,177.031088 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="289" y="204" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,408) scale(1,-1)">spoon: conduction</text>
+			<path d="M 211,143 L 180,191 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,191 L 180.861891,184.053264 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,191 L 185.977325,187.356982 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,191 L 135,174 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 135,174 L 141.972421,173.379243 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 135,174 L 139.820382,179.075816 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="22" y="196" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,392) scale(1,-1)">warm air rises:</text>
+			<text x="22" y="180" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,360) scale(1,-1)">natural convection</text>
+			<polyline points="337 92, 349 97, 361 92, 373 87, 385 92, 397 97" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polyline points="337 110, 349 115, 361 110, 373 105, 385 110, 397 115" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polyline points="337 128, 349 133, 361 128, 373 123, 385 128, 397 133" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<text x="352" y="66" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,132) scale(1,-1)">radiation to surfaces</text>
+			<circle cx="225" cy="174" r="3" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,48%,8%); fill-rule: evenodd;"/>
+			<path d="M 225,180 L 230,215 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 230,215 L 226.094445,209.190814 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 230,215 L 232.12276,208.329626 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="249" cy="174" r="3" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,48%,8%); fill-rule: evenodd;"/>
+			<path d="M 249,180 L 254,215 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 254,215 L 250.094445,209.190814 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 254,215 L 256.12276,208.329626 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="273" cy="174" r="3" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1; fill: rgb(68%,48%,8%); fill-rule: evenodd;"/>
+			<path d="M 273,180 L 278,215 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 278,215 L 274.094445,209.190814 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 278,215 L 280.12276,208.329626 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="156" y="216" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(68%,48%,8%); stroke:none;" transform="translate(0,432) scale(1,-1)">vapour</text>
+			<text x="27" y="35" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,70) scale(1,-1)">Escaping vapour also carries energy: evaporation is phase change plus mass transfer.</text>
+			<text x="27" y="15" style="font-family: Arial, sans-serif; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,30) scale(1,-1)">Conduction through the cup wall and convection from that wall are consecutive stages of one path.</text>
+		</g>
+	</g>
+</svg>

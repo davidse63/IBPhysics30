@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="232" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 232" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 5.2, figure 1</title>
+	<desc>Locate the boundary and draw its perpendicular normal. In this lower-to-higher-index example the transmitted ray is closer to the normal. Use the ray-normal angles in Snell law; a surface angle would need converting.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="232"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-232)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="215" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,430) scale(1,-1)">REFRACTION: MEASURE ANGLES FROM THE NORMAL</text>
+			<rect x="25" y="34" width="449" height="86" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(88%,94%,96%); fill-rule: evenodd;"/>
+			<path d="M 25,120 L 474,120 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 227,35 L 227,199 Z" style="stroke: rgb(60%,69%,72%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 4, 3;"/>
+			<text x="237" y="191" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,382) scale(1,-1)">normal</text>
+			<path d="M 108,198 L 227,120 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 227,120 L 223.397501,126.001833 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 227,120 L 220.059253,120.908865 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 227,120 L 281,39 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 281,39 L 280.037045,45.933449 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 281,39 L 274.97026,42.555593 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="58" y="165" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,330) scale(1,-1)">air: lower n</text>
+			<text x="310" y="73" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,146) scale(1,-1)">glass: higher n</text>
+			<text x="174" y="157" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,314) scale(1,-1)">theta1</text>
+			<text x="235" y="80" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,160) scale(1,-1)">theta2</text>
+			<text x="13" y="10" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,20) scale(1,-1)">Here theta2&lt;theta1: the ray bends toward the normal. Frequency stays the same.</text>
+		</g>
+	</g>
+</svg>

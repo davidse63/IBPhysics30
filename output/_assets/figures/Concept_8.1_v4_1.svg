@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="270" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 270" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 8.1, figure 1</title>
+	<desc>Track A and Z independently. Alpha removes four nucleons including two protons; beta-minus converts a neutron to a proton; gamma changes nuclear energy. Then balance the complete decay equation, including all required emitted particles.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="270"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-270)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="253" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,506) scale(1,-1)">NUCLEAR DECAY: COUNT NUCLEONS AND FOLLOW THE PROCESS</text>
+			<rect x="10" y="47" width="153" height="184" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="18" y="214" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,428) scale(1,-1)">ALPHA</text>
+			<rect x="177" y="47" width="153" height="184" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="185" y="214" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,428) scale(1,-1)">BETA-MINUS</text>
+			<rect x="344" y="47" width="153" height="184" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="352" y="214" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,428) scale(1,-1)">GAMMA</text>
+			<circle cx="48" cy="184" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="61" cy="184" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="74" cy="184" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="87" cy="184" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="48" cy="171" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="61" cy="171" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="74" cy="171" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="87" cy="171" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<text x="28" y="148" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,296) scale(1,-1)">A=8, Z=4</text>
+			<path d="M 83,138 L 83,119 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 83,119 L 86.044759,125.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 83,119 L 79.955241,125.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="31" cy="99" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="44" cy="99" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="57" cy="99" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="70" cy="99" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="103" cy="99" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="116" cy="99" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="129" cy="99" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="142" cy="99" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<text x="23" y="78" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,156) scale(1,-1)">daughter</text>
+			<text x="104" y="78" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,156) scale(1,-1)">alpha</text>
+			<circle cx="202" cy="176" r="10" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<text x="199" y="173" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,346) scale(1,-1)">n</text>
+			<path d="M 219,176 L 271,176 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 271,176 L 264.69687,179.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 271,176 L 264.69687,172.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="291" cy="176" r="10" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<text x="288" y="173" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,346) scale(1,-1)">p</text>
+			<path d="M 231,161 L 231,126 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 231,126 L 234.044759,132.30313 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 231,126 L 227.955241,132.30313 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="231" cy="111" r="6" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,66%); fill-rule: evenodd;"/>
+			<text x="228" y="108" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,216) scale(1,-1)">-</text>
+			<text x="247" y="108" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,216) scale(1,-1)">electron</text>
+			<text x="190" y="79" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,158) scale(1,-1)">+ antineutrino</text>
+			<circle cx="389" cy="181" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="402" cy="181" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="415" cy="181" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="428" cy="181" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<path d="M 408,159 L 408,121 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 408,121 L 411.044759,127.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 408,121 L 404.955241,127.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="389" cy="98" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="402" cy="98" r="5" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="415" cy="98" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="428" cy="98" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<polyline points="430 176, 438 181, 446 176, 454 171, 462 176" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<text x="428" y="150" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,300) scale(1,-1)">photon</text>
+			<text x="359" y="78" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,156) scale(1,-1)">same A and Z</text>
+			<text x="16" y="27" style="font-family: Arial, sans-serif; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,54) scale(1,-1)">Red nucleons: protons. Green nucleons: neutrons. Cluster positions are counting aids, not nuclear geometry.</text>
+			<text x="16" y="9" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,18) scale(1,-1)">Alpha: A-4, Z-2. Beta-minus: A unchanged, Z+1. Gamma: lower nuclear energy.</text>
+		</g>
+	</g>
+</svg>

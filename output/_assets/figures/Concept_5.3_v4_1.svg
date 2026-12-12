@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="370" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 370" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 5.3, figure 1</title>
+	<desc>Trace the two rays from the object tip. Outside the focal length, outgoing rays actually meet and form a real image. Inside the focal length, only backward extensions meet: the image is virtual. The gold arrow marks the predicted image, not a light ray.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="370"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-370)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="353" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,706) scale(1,-1)">CONVERGING LENS: ACTUAL RAYS VERSUS BACKWARD EXTENSIONS</text>
+			<text x="8" y="337" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,674) scale(1,-1)">Object outside f: real, inverted image</text>
+			<path d="M 20,270 L 480,270 Z" style="stroke: rgb(59%,69%,72%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,231 L 268,310 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="276" y="314" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,628) scale(1,-1)">lens</text>
+			<path d="M 188,266 L 188,274 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="184" y="255" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,510) scale(1,-1)">F</text>
+			<path d="M 348,266 L 348,274 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="344" y="255" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,510) scale(1,-1)">F</text>
+			<path d="M 118,270 L 118,297 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 118,297 L 114.955241,290.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 118,297 L 121.044759,290.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 118,297 L 268,297 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,297 L 439.428571,239.142857 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 434.430054,244.043349 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 432.482756,238.273578 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 118,297 L 268,270 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,270 L 439.428571,239.142857 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 433.764524,243.256076 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 432.685748,237.262875 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,270 L 439.428571,239.142857 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 442.47333,245.445987 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 439.428571,239.142857 L 436.383813,245.445987 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="96" y="243" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,486) scale(1,-1)">object</text>
+			<text x="420.42857142857144" y="225.14285714285714" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(68%,48%,8%); stroke:none;" transform="translate(0,450) scale(1,-1)">image</text>
+			<text x="8" y="175" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,350) scale(1,-1)">Object inside f: virtual, upright image</text>
+			<path d="M 20,90 L 480,90 Z" style="stroke: rgb(59%,69%,72%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,51 L 268,130 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 2;"/>
+			<text x="276" y="134" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,268) scale(1,-1)">lens</text>
+			<path d="M 188,86 L 188,94 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="184" y="75" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,150) scale(1,-1)">F</text>
+			<path d="M 348,86 L 348,94 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="344" y="75" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,150) scale(1,-1)">F</text>
+			<path d="M 223,90 L 223,117 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 223,117 L 219.955241,110.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 223,117 L 226.044759,110.69687 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 223,117 L 268,117 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,117 L 450,55.575 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 450,55.575 L 445.001482,60.475492 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 450,55.575 L 443.054184,54.705721 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 223,117 L 268,90 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 268,90 L 363,33 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 363,33 L 359.161626,38.853793 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 363,33 L 356.028595,33.632074 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 165.142857,151.714286 L 268,117 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 3, 3;"/>
+			<path d="M 165.142857,151.714286 L 268,90 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.4; stroke-dasharray: 3, 3;"/>
+			<path d="M 165.142857,90 L 165.142857,151.714286 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 165.142857,151.714286 L 162.098098,145.411156 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 165.142857,151.714286 L 168.187616,145.411156 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="201" y="63" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,126) scale(1,-1)">object</text>
+			<text x="146.14285714285714" y="76" style="font-family: Arial, sans-serif; font-size: 8px;fill: rgb(68%,48%,8%); stroke:none;" transform="translate(0,152) scale(1,-1)">image</text>
+			<text x="8" y="4" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,8) scale(1,-1)">Solid lines: physical light paths. Dashed lines: backward extensions. Paraxial thin-lens model.</text>
+		</g>
+	</g>
+</svg>

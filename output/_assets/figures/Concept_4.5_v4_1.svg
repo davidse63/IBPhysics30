@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="210" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 210" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 4.5, figure 1</title>
+	<desc>First identify the applied flux change, then the induced field needed to oppose that change. Only then use the loop right-hand rule for current. This is a side-view schematic; when the magnet retreats, the required induced field reverses.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="210"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-210)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="193" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,386) scale(1,-1)">LENZ LAW: OPPOSE THE CHANGE IN FLUX</text>
+			<rect x="25" y="86" width="100" height="45" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(95%,90%,87%); fill-rule: evenodd;"/>
+			<text x="33" y="114" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,228) scale(1,-1)">S        N</text>
+			<path d="M 135,109 L 194,109 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 194,109 L 187.69687,112.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 194,109 L 187.69687,105.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="129" y="132" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,264) scale(1,-1)">approach</text>
+			<ellipse cx="271.0" cy="109.0" rx="12.0" ry="43.0" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 3; fill: none; fill-rule: evenodd;"/>
+			<path d="M 198,109 L 326,109 Z" style="stroke: rgb(63%,71%,74%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 326,109 L 319.69687,112.044759 Z" style="stroke: rgb(63%,71%,74%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 326,109 L 319.69687,105.955241 Z" style="stroke: rgb(63%,71%,74%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="201" y="43" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,86) scale(1,-1)">Applied flux to the right increases</text>
+			<path d="M 307,166 L 225,166 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 225,166 L 231.30313,162.955241 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 225,166 L 231.30313,169.044759 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="213" y="184" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,368) scale(1,-1)">Induced field points left</text>
+			<text x="342" y="125" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,250) scale(1,-1)">Near face becomes N</text>
+			<text x="342" y="104" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,208) scale(1,-1)">It repels the approaching N.</text>
+			<text x="13" y="12" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,24) scale(1,-1)">To choose current direction, view the loop from the magnet: its near face is N, so current is anticlockwise.</text>
+		</g>
+	</g>
+</svg>

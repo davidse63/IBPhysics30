@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="499" height="185" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 185" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="185"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-185)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="1" y="28" width="157" height="148" style="stroke: rgb(75%,82%,82%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="10" y="156" style="font-family: KevinArial; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,312) scale(1,-1)">CONDUCTION</text>
+			<rect x="171" y="28" width="157" height="148" style="stroke: rgb(75%,82%,82%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="180" y="156" style="font-family: KevinArial; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,312) scale(1,-1)">CONVECTION</text>
+			<rect x="341" y="28" width="157" height="148" style="stroke: rgb(75%,82%,82%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="350" y="156" style="font-family: KevinArial; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,312) scale(1,-1)">RADIATION</text>
+			<circle cx="18" cy="112" r="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,33%,22%); fill-rule: evenodd;"/>
+			<circle cx="44" cy="112" r="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,33%,22%); fill-rule: evenodd;"/>
+			<circle cx="70" cy="112" r="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="96" cy="112" r="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<circle cx="122" cy="112" r="7" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<path d="M 18,88 L 128,88 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 128,88 L 121.69687,91.044759 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 128,88 L 121.69687,84.955241 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="10" y="62" style="font-family: KevinArial; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,124) scale(1,-1)">Microscopic interactions</text>
+			<text x="10" y="46" style="font-family: KevinArial; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,92) scale(1,-1)">No bulk material flow needed</text>
+			<path d="M 194,89 L 194,130 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 194,130 L 190.955241,123.69687 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 194,130 L 197.044759,123.69687 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 194,130 L 292,130 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,130 L 285.69687,133.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,130 L 285.69687,126.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,130 L 292,89 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,89 L 295.044759,95.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,89 L 288.955241,95.30313 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 292,89 L 194,89 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 194,89 L 200.30313,85.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 194,89 L 200.30313,92.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="183" y="62" style="font-family: KevinArial; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,124) scale(1,-1)">Moving liquid or gas</text>
+			<text x="183" y="46" style="font-family: KevinArial; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,92) scale(1,-1)">Bulk flow transports energy</text>
+			<rect x="350" y="89" width="15" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,33%,22%); fill-rule: evenodd;"/>
+			<rect x="475" y="89" width="12" height="48" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<polyline points="373 99, 383 104, 393 99, 403 94, 413 99, 423 104, 433 99, 443 94, 453 99" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<path d="M 453,99 L 468,99 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,99 L 461.69687,102.044759 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,99 L 461.69687,95.955241 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polyline points="373 114, 383 119, 393 114, 403 109, 413 114, 423 119, 433 114, 443 109, 453 114" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<path d="M 453,114 L 468,114 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,114 L 461.69687,117.044759 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,114 L 461.69687,110.955241 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<polyline points="373 129, 383 134, 393 129, 403 124, 413 129, 423 134, 433 129, 443 124, 453 129" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.2; fill: None; fill-rule: evenodd;"/>
+			<path d="M 453,129 L 468,129 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,129 L 461.69687,132.044759 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<path d="M 468,129 L 461.69687,125.955241 Z" style="stroke: rgb(73%,33%,22%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="350" y="62" style="font-family: KevinArial; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,124) scale(1,-1)">Electromagnetic energy</text>
+			<text x="350" y="46" style="font-family: KevinArial; font-size: 8.5px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,92) scale(1,-1)">Can cross vacuum</text>
+			<text x="2" y="9" style="font-family: KevinArial; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,18) scale(1,-1)">Three mechanisms; a real object can use several at once. Evaporation is a phase/mass-transfer process.</text>
+		</g>
+	</g>
+</svg>

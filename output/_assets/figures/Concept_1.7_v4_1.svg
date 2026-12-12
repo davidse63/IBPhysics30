@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="204" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 204" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 1.7, figure 1</title>
+	<desc>At the marked instant, velocity is tangent while acceleration and resultant force point toward the centre. Their different directions explain how speed can stay constant while velocity changes. First identify which real forces supply the inward components.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="204"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-204)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="187" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,374) scale(1,-1)">UNIFORM CIRCULAR MOTION: SPEED CONSTANT, DIRECTION CHANGES</text>
+			<circle cx="176" cy="102" r="66" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="176" cy="102" r="3" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,23%,29%); fill-rule: evenodd;"/>
+			<circle cx="242" cy="102" r="5" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,49%,45%); fill-rule: evenodd;"/>
+			<path d="M 242,102 L 242,165 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 242,165 L 238.955241,158.69687 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 242,165 L 245.044759,158.69687 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 237,102 L 183,102 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 183,102 L 189.30313,98.955241 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 183,102 L 189.30313,105.044759 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="255" y="151" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,302) scale(1,-1)">velocity: tangent</text>
+			<text x="279" y="96" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,192) scale(1,-1)">resultant force: inward</text>
+			<text x="280" y="66" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,132) scale(1,-1)">F_inward = mv^2/r</text>
+			<text x="280" y="45" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,90) scale(1,-1)">Not an extra force on the diagram.</text>
+			<text x="10" y="11" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,22) scale(1,-1)">Tension, friction, gravity or other actual interactions can supply the inward resultant.</text>
+		</g>
+	</g>
+</svg>

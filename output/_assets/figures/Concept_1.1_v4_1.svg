@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="202" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 202" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 1.1, figure 1</title>
+	<desc>Read the spread and the centre separately. A tight cluster can be consistently wrong. Use repeats to investigate random spread, and a reference/calibration check to investigate systematic bias.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="202"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-202)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="185" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,370) scale(1,-1)">ACCURACY AND PRECISION ANSWER DIFFERENT QUESTIONS</text>
+			<circle cx="83" cy="105" r="15" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="83" cy="105" r="30" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="83" cy="105" r="45" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<path d="M 35,105 L 131,105 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 83,57 L 83,153 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="105" cy="123" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="108" cy="124" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="106" cy="128" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="111" cy="127" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<text x="18" y="34" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,68) scale(1,-1)">Precise, biased</text>
+			<circle cx="249" cy="105" r="15" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="249" cy="105" r="30" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="249" cy="105" r="45" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<path d="M 201,105 L 297,105 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 249,57 L 249,153 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="227" cy="110" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="262" cy="126" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="245" cy="86" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="266" cy="92" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<text x="184" y="34" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,68) scale(1,-1)">Scattered, near centre</text>
+			<circle cx="415" cy="105" r="15" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="415" cy="105" r="30" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<circle cx="415" cy="105" r="45" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1; fill: none; fill-rule: evenodd;"/>
+			<path d="M 367,105 L 463,105 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 415,57 L 415,153 Z" style="stroke: rgb(70%,78%,79%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="412" cy="106" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="416" cy="108" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="419" cy="103" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="413" cy="102" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<text x="350" y="34" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,68) scale(1,-1)">Precise, near centre</text>
+			<text x="10" y="8" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,16) scale(1,-1)">Centre = reference value. Dots = repeated readings; the drawing is an analogy, not measurement data.</text>
+		</g>
+	</g>
+</svg>

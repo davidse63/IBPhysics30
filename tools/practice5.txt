@@ -1,0 +1,20 @@
+3.3|Mark the force direction on a third charge of +3 nC at the same point. Take E = 400 N/C. Calculate the force.|Right. (3 × 10⁻⁹)(400) = 1.2 × 10⁻⁶ N.
+6.2|Use the graph to sketch a second metal with a higher work function. Label its new intercept and compare slopes.|Draw a parallel line starting farther right. The threshold φ/h rises while h stays fixed.
+1.2|Shade only the interval from 2 to 4 s. Calculate the displacement in that interval.|The endpoint velocities are 3 and 4 m/s. The trapezoid gives ½(3 + 4) × 2 = 7 m.
+1.3|Compare vertical velocities at 2 and 4 s. Use g = 9.81 m/s² and the time of the peak.|One second either side of the peak gives +9.81 and −9.81 m/s for upward positive.
+1.4|Add values to the arrows for a 4 kg box with a 20 N horizontal pull and 8 N friction. Find acceleration.|N = mg ≈ 39.2 N. The horizontal resultant is 12 N right, so acceleration is 3 m/s² right.
+1.7|Draw the path if the string breaks at the top of the circle instead. Follow the rotation shown.|The motion is counterclockwise. At the top, draw a horizontal tangent pointing left.
+2.1|Trace only the first 0.050 s of each stop. Which has removed more forward momentum by then?|The short stop removes 30 N·s and the long one 15 N·s. Their complete impulses are equal.
+2.2|Annotate both rows with the initial and final kinetic energies in joules. Account for the loss.|Each starts at 8 J. The final values are 4 J and 2 J. Deformation, heat and sound account for the differences.
+2.3|Reverse the north arrow and redraw the total momentum. Determine its new direction and magnitude.|The total is still 5 kg·m/s, now at 36.9° south of east. Only the vertical component changes sign.
+3.1|Use the induction sequence. Label the electron flow if a positive rod replaces the negative one. State the final sign.|Electrons move from Earth into the conductor. Disconnect Earth first, then remove the rod. Net charge is negative.
+3.2|At the midpoint between +Q and +4Q draw the two fields to scale. What is the resultant direction?|The leftward field is four times the rightward field at equal distance. The net field points left.
+3.4|Use a plate spacing of 3.0 cm. Label field magnitude and draw the force on an electron.|6/0.030 = 200 V/m to the right. The force on the electron points left.
+4.2|Reverse only the magnetic field. Draw the first quarter of each new trajectory.|The positive charge curves down and the negative charge curves up. Radii stay unchanged.
+4.3|For E = 1200 V/m and B = 4.0 mT, label the middle path with a speed. Choose the path for +q at 400 km/s.|1200/0.004 = 300 km/s. At 400 km/s the positive particle takes the upper path.
+4.5|In the withdrawal panel draw the nearest pole of the loop and explain its interaction with the magnet.|The near face is south. It attracts the departing north pole, opposing the reduction of flux.
+5.2|Extend the middle panel with the reflected ray. Mark its angle relative to the surface.|Reflection is at 41.8° to the normal, or 48.2° to the surface. The transmitted direction is along the surface.
+5.3|Mark both 2F points. Place the object at the left 2F. Draw the two principal rays and locate the new image.|The rays cross at the far 2F. The image is real, inverted and the same size. M = −1.
+5.5|Sketch a third pair arriving one full cycle apart. Predict the result if one slit is blocked.|A full cycle gives a bright maximum. One slit removes the two-slit pattern. Single-slit diffraction can remain.
+7.2|Annotate the red line with its photon energy using hc = 1240 eV·nm. Explain the sign of the atom’s energy change.|1240/656 ≈ 1.89 eV. Emission lowers atomic energy by 1.89 eV.
+8.2|Draw the expected curve without background. Label its values at 0, 1, 2 and 3 half-lives.|Shift the measured curve down 20 units. Mark 100, 50, 25 and 12.5. The new asymptote is zero.

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="218" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 218" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 1.4, figure 1</title>
+	<desc>Choose the block before drawing arrows. The four arrows are interactions acting on it; ma describes the effect of their resultant. Arrow lengths here are schematic. Use separate horizontal and vertical equations.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="218"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-218)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="201" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,402) scale(1,-1)">FREE-BODY DIAGRAM: FORCES ON ONE CHOSEN BLOCK</text>
+			<path d="M 30,78 L 465,78 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="215" y="78" width="62" height="43" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="223" y="104" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,208) scale(1,-1)">block</text>
+			<path d="M 246,122 L 246,184 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 246,184 L 242.955241,177.69687 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 246,184 L 249.044759,177.69687 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="259" y="167" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,334) scale(1,-1)">normal N</text>
+			<path d="M 246,78 L 246,17 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 246,17 L 249.044759,23.30313 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 246,17 L 242.955241,23.30313 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="259" y="26" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,52) scale(1,-1)">weight mg</text>
+			<path d="M 278,100 L 402,100 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 402,100 L 395.69687,103.044759 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 402,100 L 395.69687,96.955241 Z" style="stroke: rgb(13%,49%,45%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="327" y="113" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(13%,49%,45%); stroke:none;" transform="translate(0,226) scale(1,-1)">pull F</text>
+			<path d="M 215,100 L 130,100 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 130,100 L 136.30313,96.955241 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 130,100 L 136.30313,103.044759 Z" style="stroke: rgb(68%,48%,8%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="108" y="114" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(68%,48%,8%); stroke:none;" transform="translate(0,228) scale(1,-1)">friction f</text>
+			<text x="15" y="152" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,304) scale(1,-1)">Vertical balance: N=mg</text>
+			<text x="15" y="133" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,266) scale(1,-1)">only for this horizontal setup.</text>
+			<text x="325" y="47" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,94) scale(1,-1)">Horizontal: F-f=ma</text>
+			<text x="325" y="29" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,58) scale(1,-1)">Do not draw an extra ma force.</text>
+		</g>
+	</g>
+</svg>

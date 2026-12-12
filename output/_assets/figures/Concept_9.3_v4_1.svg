@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="217" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 217" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 9.3, figure 1</title>
+	<desc>For series, follow one uninterrupted branch through both components. For parallel, confirm that both ends connect to the same pair of nodes. Then choose same-current or same-voltage reasoning; appearance alone can be misleading.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="217"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-217)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="200" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,400) scale(1,-1)">CIRCUIT CONNECTIONS: TRACE NODES, NOT THE SHAPE OF THE DRAWING</text>
+			<text x="32" y="172" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,344) scale(1,-1)">SERIES: one current path</text>
+			<path d="M 35,125 L 65,125 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="65" y="113" width="54" height="24" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="73" y="120" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,240) scale(1,-1)">R1</text>
+			<path d="M 119,125 L 146,125 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="146" y="113" width="54" height="24" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="154" y="120" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,240) scale(1,-1)">R2</text>
+			<path d="M 200,125 L 226,125 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<text x="35" y="72" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,144) scale(1,-1)">Same current through R1 and R2.</text>
+			<text x="35" y="52" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,104) scale(1,-1)">Voltage drops add.</text>
+			<text x="276" y="172" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,344) scale(1,-1)">PARALLEL: same two nodes</text>
+			<path d="M 287,100 L 330,100 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="330" y="88" width="58" height="24" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="338" y="95" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,190) scale(1,-1)">R</text>
+			<path d="M 388,100 L 448,100 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 287,143 L 330,143 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<rect x="330" y="131" width="58" height="24" style="stroke: rgb(65%,74%,75%); stroke-linecap: butt; stroke-width: 0.8; fill: rgb(92%,96%,96%); fill-rule: evenodd;"/>
+			<text x="338" y="138" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,276) scale(1,-1)">R</text>
+			<path d="M 388,143 L 448,143 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 287,100 L 287,143 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 448,100 L 448,143 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="287" cy="121" r="3" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<circle cx="448" cy="121" r="3" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,66%); fill-rule: evenodd;"/>
+			<text x="277" y="72" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,144) scale(1,-1)">Same voltage across both branches.</text>
+			<text x="277" y="52" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,104) scale(1,-1)">Branch currents add at a junction.</text>
+			<text x="12" y="12" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,24) scale(1,-1)">Dots identify two nodes. Redrawing wires without changing node connections does not change the circuit.</text>
+		</g>
+	</g>
+</svg>

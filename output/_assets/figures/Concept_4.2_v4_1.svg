@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="499" height="200" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 200" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>Physics concept 4.2, figure 1</title>
+	<desc>For positive charge, rightward velocity crossed with an into-page field gives upward force. Reverse the charge and the force reverses. The force is perpendicular to velocity, so a magnetic field alone bends the path without changing speed.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="200"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-200)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="5" y="183" style="font-family: Arial, sans-serif; font-size: 11px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,366) scale(1,-1)">MAGNETIC BENDING: APPLY THE CHARGE SIGN AFTER THE CROSS PRODUCT</text>
+			<path d="M 82,52 L 88,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82,58 L 88,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82,97 L 88,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82,103 L 88,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82,142 L 88,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 82,148 L 88,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,52 L 148,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,58 L 148,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,97 L 148,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,103 L 148,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,142 L 148,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 142,148 L 148,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,52 L 208,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,58 L 208,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,97 L 208,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,103 L 208,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,142 L 208,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 202,148 L 208,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,52 L 268,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,58 L 268,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,97 L 268,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,103 L 268,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,142 L 268,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 262,148 L 268,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,52 L 328,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,58 L 328,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,97 L 328,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,103 L 328,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,142 L 328,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 322,148 L 328,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,52 L 388,58 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,58 L 388,52 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,97 L 388,103 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,103 L 388,97 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,142 L 388,148 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<path d="M 382,148 L 388,142 Z" style="stroke: rgb(9%,23%,29%); stroke-linecap: butt; stroke-width: 1.4;"/>
+			<circle cx="180" cy="100" r="9" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,34%,22%); fill-rule: evenodd;"/>
+			<text x="177" y="97" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,194) scale(1,-1)">+</text>
+			<path d="M 193,100 L 265,100 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 265,100 L 258.69687,103.044759 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 265,100 L 258.69687,96.955241 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,110 L 180,165 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,165 L 176.955241,158.69687 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 180,165 L 183.044759,158.69687 Z" style="stroke: rgb(73%,34%,22%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<circle cx="335" cy="100" r="9" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,42%,66%); fill-rule: evenodd;"/>
+			<text x="332" y="97" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,194) scale(1,-1)">-</text>
+			<path d="M 348,100 L 420,100 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 420,100 L 413.69687,103.044759 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 420,100 L 413.69687,96.955241 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 335,90 L 335,35 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 335,35 L 338.044759,41.30313 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<path d="M 335,35 L 331.955241,41.30313 Z" style="stroke: rgb(21%,42%,66%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<text x="12" y="11" style="font-family: Arial, sans-serif; font-size: 9px;fill: rgb(9%,23%,29%); stroke:none;" transform="translate(0,22) scale(1,-1)">Crosses: B into the page. Both velocities point right. Magnetic force does no work on either particle.</text>
+			<text x="201" y="159" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(73%,34%,22%); stroke:none;" transform="translate(0,318) scale(1,-1)">F up</text>
+			<text x="351" y="42" style="font-family: Arial, sans-serif; font-size: 10px;fill: rgb(21%,42%,66%); stroke:none;" transform="translate(0,84) scale(1,-1)">F down</text>
+		</g>
+	</g>
+</svg>
