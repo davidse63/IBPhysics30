@@ -158,6 +158,7 @@ for fn in [out/guide,review/work]:
   d.saveIncr()
   print(fn,len(d),len(d.get_toc()))
 start=read(root/'START_HERE_v4.html').replace('_v4.','_v5.').replace('Current illustrated learning guide','Illustrated study guide · v5').replace('<h2>Other materials',f'<section><h2>Physics practice</h2><p><a href="output/{pack}#experiments">Seven interactive experiments</a></p><p><a href="output/final_review/{work}">20 worksheets and answer key</a></p></section><h2>Other materials').replace('Previous guide editions</a>','Older editions</a> · <a href="START_HERE_v4.html">v4 guide</a>')
+start=start.replace('<section class="final-review">',read(tools/'diploma_entry.html')+'<section class="final-review">')
 save(root/'START_HERE.html',start.replace('</h1>','</h1><p class="animation-entry"><a href="animations/index.html#directory" style="display:block;background:#096761;color:white;padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:700"><span aria-hidden="true">▶  </span>Explore all 45 animations</a></p>'))
 
 
