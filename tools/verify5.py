@@ -10,7 +10,17 @@ root=Path(__file__).resolve().parent.parent
 out=root/'output'
 pack=next(out.glob('*v5.html'))
 review=out/'final_review/index.html'
-ids={}
+animations=root/'animations/index.html'
+lessons=json.loads(animations.read_text(encoding='utf8').split('const lessons=')[1].split(';</script>')[0])
+lesson_ids=[l['id'] for l in lessons]
+assert len(set(lesson_ids))==45
+ids={animations:set(lesson_ids)|set(html.parse(str(animations)).xpath('//@id'))}
+for lesson in lessons:
+ if lesson['mode']!='2':assert (animations.parent/'media'/(lesson['id']+'.mp4')).is_file()
+cards=html.parse(str(pack)).xpath('//article[@class="concept"]')
+assert [c.get('id') for c in cards]==['c'+k for k in lesson_ids]
+for c,k in zip(cards,lesson_ids):
+ assert c.xpath('./a[@class="online watch"]/@href')==['../animations/index.html#'+k]
 links=0
 for file in [root/'START_HERE.html',pack,review]:
  doc=html.parse(str(file))
@@ -97,6 +107,7 @@ for file in [next(out.glob('*v5.pdf')),next((out/'final_review').glob('*v5.pdf')
   assert all('3 Change' in d[i].get_text() for i in range(20))
   nums=[1,2,10,21]
  else:
+  assert [link['uri'].split('#')[-1] for page in d for link in page.get_links() if '/animations/#' in link.get('uri','')]==lesson_ids
   print('short pages',[(p.number+1,len(p.get_text())) for p in d if len(p.get_text())<420])
   assert sum(p.get_text().count('Predict first') for p in d)==36
   nums=[1,3]+[p.number+1 for p in d if 'Beyond 2F' in p.get_text() or 'velocity graph, two' in p.get_text()]

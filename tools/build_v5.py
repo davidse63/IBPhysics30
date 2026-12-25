@@ -55,6 +55,9 @@ for k,(ask,see,why,eq,change,answer,trap) in notes.items():
  if k in tasks:section+=f'<a class="online" href="final_review/{work}#page={list(tasks).index(k)+1}">Try worksheet {list(tasks).index(k)+1} ↗</a>'
  if k in labs:section+=f'<div id="lab{k}" class="lab5" data-lab="{k}"></div>'
  card.find('section').addnext(frag(section+'</section>'))
+for card in a.xpath('//article[@class="concept"]'):
+ k=card.get('id')[1:]
+ card.find('h3').addnext(frag(f'<a class="online watch" href="../animations/index.html#{k}" target="_blank" rel="noopener"><span aria-hidden="true">▶  </span>Watch animation {k}</a>'))
 assert len(index)==41 and len(notes)==36
 with (out/'reference/Illustration_Index_v5.csv').open('w',encoding='utf-8-sig',newline='') as f:
  w=csv.writer(f);w.writerow('Concept,File,Caption,Observe,Explain,Equation,Variation,Answer,Trap'.split(','));w.writerows(index)
@@ -69,7 +72,7 @@ nav.insert(2,frag(f'<a href="final_review/{work}">20 physics worksheets</a>'))
 nav.insert(3,frag('<a href="final_review/index.html">Diagnostic and retest</a>'))
 node('v4-start').find('h1').addnext(frag(f'<p class="online"><a href="#experiments">Run an experiment</a> · <a href="final_review/{work}">Physics workbook</a> · <a href="final_review/index.html">Exam review</a> · <a href="reference/Illustration_Index_v5.csv">Figure index</a></p>'))
 style=etree.SubElement(a.find('head'),'style')
-style.text=read(tools/'style5.css')
+style.text=read(tools/'style5.css')+'.concept h3:has(+.watch){margin-bottom:10px}.concept a.watch{display:inline-block;padding:9px 16px;border-radius:7px;background:#096761;color:#fff;font:600 16px/1.5 Arial,sans-serif;text-decoration:none}.concept a.watch:hover,.concept a.watch:focus-visible{background:#064c49;text-decoration:underline}@media print{.concept a.watch{display:none}}'
 body=etree.SubElement(a,'body')
 body.extend([nav,a.find('.//main')])
 script=etree.SubElement(body,'script')
@@ -138,6 +141,16 @@ for fn in [out/guide,review/work]:
     if re.match(r'^\d\. ',title) or title in ['Labs and experimental thinking','Source notes and scope']:toc.append([1,title,pnum])
     elif re.match(r'^\d\.\d ',title):toc.append([2,title,pnum])
    assert sum(level==2 for level,_,_ in toc)==45
+   for level,title,pnum in toc:
+    if level!=2:continue
+    k=title.split()[0]
+    page=d[pnum-1]
+    y=next(b[1] for b in page.get_text('blocks') if 'COMPLETEDSUMMARY' in b[4].replace(' ',''))
+    rect=pdf.Rect(424,y-3,540,y+14)
+    assert not page.get_text('words',clip=rect),title
+    page.insert_text((430,y+9),f'Watch animation {k}',fontname='hebo',fontsize=10,color=(.03,.39,.37))
+    page.draw_line((430,y+11),(527,y+11),color=(.03,.39,.37),width=.55)
+    page.insert_link({'kind':pdf.LINK_URI,'from':rect,'uri':f'https://davidse63.github.io/IBPhysics30/animations/#{k}'})
   else:
    assert len(d)==25
    toc=[[1,f'{i:02}  {titles[k]}',i] for i,k in enumerate(tasks,1)]+[[1,'Answers '+str(i)+'–'+str(i+3),21+j] for j,i in enumerate(range(1,21,4))]
@@ -145,7 +158,7 @@ for fn in [out/guide,review/work]:
   d.saveIncr()
   print(fn,len(d),len(d.get_toc()))
 start=read(root/'START_HERE_v4.html').replace('_v4.','_v5.').replace('Current illustrated learning guide','Illustrated study guide · v5').replace('<h2>Other materials',f'<section><h2>Physics practice</h2><p><a href="output/{pack}#experiments">Seven interactive experiments</a></p><p><a href="output/final_review/{work}">20 worksheets and answer key</a></p></section><h2>Other materials').replace('Previous guide editions</a>','Older editions</a> · <a href="START_HERE_v4.html">v4 guide</a>')
-save(root/'START_HERE.html',start)
+save(root/'START_HERE.html',start.replace('</h1>','</h1><p class="animation-entry"><a href="animations/index.html#directory" style="display:block;background:#096761;color:white;padding:14px 22px;border-radius:10px;text-decoration:none;font-weight:700"><span aria-hidden="true">▶  </span>Explore all 45 animations</a></p>'))
 
 
 
