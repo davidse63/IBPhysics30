@@ -9,7 +9,7 @@ main{max-width:1210px;padding:30px 42px 60px;margin:auto}a{color:#066c69;text-un
 button,select{border:1px solid #a6bec4;border-radius:6px;padding:7px 13px;cursor:pointer;background:white;line-height:1.45}
 button:hover,button[aria-pressed=true]{background:#dcefe9;color:#0d554f}button:disabled{opacity:.48;cursor:default}
 :focus-visible{outline:3px solid #f5a332;outline-offset:3px}button svg{width:16px;height:16px;vertical-align:-3px;stroke:currentColor;stroke-width:2;fill:none}
-nav{gap:8px}nav strong{font-size:15px}nav span{margin:0 10px;color:#536a79;font-variant-numeric:tabular-nums}
+nav .course{display:flex;align-items:center;flex-wrap:wrap;gap:4px 18px;margin-right:auto}#guide{padding:7px 0;font-weight:600;text-underline-offset:3px}nav{gap:8px}nav strong{font-size:15px}nav span{margin:0 10px;color:#536a79;font-variant-numeric:tabular-nums}
 h1{font-size:clamp(27px,3vw,38px);margin:18px 0 5px;letter-spacing:-.6px}h1 span{color:#14746f;margin-right:11px}
 #question{font-size:19px;line-height:1.45;margin:8px 0 19px}#question strong{color:#096761}
 #lab{background:#091928;color:#f4faff;padding:18px 24px;border-radius:12px}
@@ -43,7 +43,7 @@ summary{font-size:18px;color:#09645e;cursor:pointer;font-weight:650}details p{fo
 #total{font-size:16px;font-weight:500;color:#526b7b;margin-left:12px}
 #help{font-size:14px;color:#496274}#bottom{display:flex;gap:20px;justify-content:space-between;align-items:center;margin:8px 0}#bottom label{font-weight:600;font-size:15px}#bottom input{accent-color:#0c7368;width:18px;height:18px;vertical-align:-4px}
 @media(max-width:940px){main{padding:19px}#lab{padding:17px}#screen.solo{grid-template-columns:1.55fr 1fr}#tools{gap:8px}#screen{gap:12px}}
-@media(max-width:790px){#list{grid-template-columns:1fr}#screen.solo,#screen,#coach{grid-template-columns:1fr}#screen.solo #coach{padding:0}#screen.solo #coach p{margin:7px 0 11px}#coach{gap:10px}#params,#screen.solo #params{display:flex;gap:12px}nav strong{width:100%}nav{justify-content:space-between}nav span{margin:0}nav button{font-size:14px;padding:7px 9px}#movie{max-width:560px;width:100%;margin:auto}#diagram{max-width:580px;margin:auto;width:100%}#tools input{order:-1;flex-basis:100%;width:100%}#tools{justify-content:space-between;margin-top:13px}#tools select,#tools button{padding:6px 9px;font-size:14px}#time{font-size:13px;min-width:0}#tools #play{min-width:63px}#coach strong{font-size:17px}#question{font-size:17px}#find select{max-width:100%}#find input{width:100%}}
+@media(max-width:790px){#list{grid-template-columns:1fr}#screen.solo,#screen,#coach{grid-template-columns:1fr}#screen.solo #coach{padding:0}#screen.solo #coach p{margin:7px 0 11px}#coach{gap:10px}#params,#screen.solo #params{display:flex;gap:12px}nav .course{width:100%}nav{justify-content:space-between}nav span{margin:0}nav button{font-size:14px;padding:7px 9px}#movie{max-width:560px;width:100%;margin:auto}#diagram{max-width:580px;margin:auto;width:100%}#tools input{order:-1;flex-basis:100%;width:100%}#tools{justify-content:space-between;margin-top:13px}#tools select,#tools button{padding:6px 9px;font-size:14px}#time{font-size:13px;min-width:0}#tools #play{min-width:63px}#coach strong{font-size:17px}#question{font-size:17px}#find select{max-width:100%}#find input{width:100%}}
 @media(max-width:500px){main{padding:12px}#lab{margin-inline:-6px;padding:12px 10px}#tools{gap:5px}#bottom{gap:6px}#bottom label{font-size:13px}#list a{font-size:15px}#screen .caption{font-size:11px}#find input{flex-basis:100%}#screen.solo #coach{order:2}#screen.solo #diagram{order:1}#prev svg,#next svg{display:none}#tools #reset{padding-inline:6px}#bottom button{font-size:14px}#help{font-size:13px}}
 
 #enlarge{font-size:13px;background:none;color:#c6ddff;line-height:1.3;padding:3px 8px;border-color:#49687f}
@@ -58,7 +58,7 @@ body:has(#lab.big){overflow:hidden}
 @media(max-height:520px){#lab.big{padding:6px 14px}#lab.big canvas{max-height:calc(100dvh - 108px)}#lab.big #tools{padding:4px;gap:6px}#lab.big #tools input{flex:1 1 80px;order:0;width:auto}}
 @media(max-width:500px) and (orientation:portrait){#lab.big #diagram{overflow:auto}#lab.big canvas{width:600px;max-height:none}#lab.big #diagram .caption{position:sticky;left:0;background:#091928}}
 </style></head><body><main>
-<nav><strong>KEVIN / PHYSICS 30</strong><button id="browse">All lessons</button><span id="counter"></span><button id="prev"><svg viewBox="0 0 20 20"><path d="M13 4l-6 6 6 6"/></svg> Previous</button><button id="next">Next <svg viewBox="0 0 20 20"><path d="M7 4l6 6-6 6"/></svg></button></nav>
+<nav><div class="course"><strong>KEVIN / PHYSICS 30</strong><a id="guide" href="../output/Kevin_Physics_Study_Pack_v5.html">Back to study guide</a></div><button id="browse">All lessons</button><span id="counter"></span><button id="prev"><svg viewBox="0 0 20 20"><path d="M13 4l-6 6 6 6"/></svg> Previous</button><button id="next">Next <svg viewBox="0 0 20 20"><path d="M7 4l6 6-6 6"/></svg></button></nav>
 <h1 id="title"></h1><p id="question"></p>
 <section id="lab" aria-label="Animation player">
 <div id="screen">

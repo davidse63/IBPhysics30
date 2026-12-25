@@ -73,6 +73,8 @@ function loadLesson(id){
  hasFilm=active.mode!=='2'
  $('title').innerHTML='<span>'+active.id+'</span>'+active.title
  document.title=active.id+' '+active.title+' | Physics 30'
+ $('guide').hash='c'+active.id
+ $('guide').textContent='Back to concept '+active.id
  $('counter').textContent=(index+1)+' / 45'
  $('prev').disabled=index===0;$('next').disabled=index===44
  $('advance').textContent=index===44?'Back to library':'Next lesson'
